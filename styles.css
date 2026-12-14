@@ -85,13 +85,13 @@ code { font-family: var(--mono); font-size: .9em; }
 .bandeau-titre img { display: block; width: 40px; height: 40px; object-fit: contain; }
 .bandeau-titre:hover { background: var(--jaune-soft); }
 
-/* Les onze parties défilent quand la fenêtre est étroite ; code et champ restent visibles. */
+/* Les parties défilent quand la fenêtre est étroite ; code et champ restent visibles. */
 .bandeau-parties { flex: 1 1 auto; min-width: 0; height: 100%; overflow-x: auto; overflow-y: hidden; scrollbar-width: thin; scrollbar-color: var(--line) transparent; }
 .parties { display: flex; height: 100%; margin: 0; padding: 0; list-style: none; white-space: nowrap; }
 .partie { display: flex; align-items: stretch; }
 .partie-lien {
   display: flex; align-items: center;
-  padding: 3px 1px 0 8px;
+  padding: 3px 1px 0 5px;
   border-bottom: 3px solid transparent;
   color: var(--teal-sombre);
   font: 600 13px/1 var(--condensed);
@@ -99,7 +99,7 @@ code { font-family: var(--mono); font-size: .9em; }
 }
 .partie-lien:hover { color: var(--ink); background: var(--jaune-soft); }
 .partie.active .partie-lien { color: var(--ink); border-bottom-color: var(--orange); }
-.partie-menu-bouton { display: grid; place-items: center; width: 16px; padding: 0; border: 0; border-bottom: 3px solid transparent; background: none; color: var(--teal); font-size: 11px; cursor: pointer; }
+.partie-menu-bouton { display: grid; place-items: center; width: 15px; padding: 0; border: 0; border-bottom: 3px solid transparent; background: none; color: var(--teal); font-size: 11px; cursor: pointer; }
 .partie-menu-bouton:hover, .partie-menu-bouton[aria-expanded="true"] { color: var(--ink); background: var(--jaune-soft); }
 .partie.active .partie-menu-bouton { border-bottom-color: var(--orange); }
 /* Le menu vit hors du bandeau qui défile : position fixe, gauche posée par app.js. */
