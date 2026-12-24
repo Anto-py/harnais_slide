@@ -148,7 +148,7 @@
   </g>
 </svg>
 </div><nav class="slide-liens" aria-label="Détours"><a href="#h1" data-aller="H1" class="lien-detour"><span class="code">H1</span> Le cheval</a></nav></div>
-<aside class="a-faire complement" aria-label="À faire"><p class="consigne">Ouvrez le même dossier avec un autre agent : lui aussi commence par lire <code>AGENTS.md</code>, car tout agent sait lire du texte. Ce qui reste loué, c’est le modèle.</p></aside>
+<aside class="a-faire complement" aria-label="À faire"><p class="consigne">Ouvrez le même dossier avec un autre agent : lui aussi lit <code>AGENTS.md</code>, directement ou par un fichier pont, car tout agent sait lire du texte. Ce qui reste loué, c’est le modèle.</p></aside>
 </section>
 
 <section class="slide" id="a3" data-code="A3" data-partie="avantages" data-chapter="avantages" data-chapter-label="Avantages" aria-label="A3, Prêt pour l&#x27;IA en local">
@@ -3312,7 +3312,7 @@
 </section>
 
 <section class="slide" id="r1" data-code="R1" data-partie="ressources" data-chapter="ressources" data-chapter-label="Ressources" aria-label="R1, Encore plus de super-pouvoirs">
-<div class="slide-frame"><header class="slide-tete"><span class="slide-code">R1</span><h2 class="slide-titre">Encore plus de super-pouvoirs</h2></header><p class="slide-projection">Sept programmes gratuits que l’agent sait piloter. Aucun n’est nécessaire : installez-les le jour où ils servent.</p><div class="slide-visuel"><svg class="scene-svg" viewBox="0 0 1200 400" role="img" aria-label="Sept programmes gratuits. En haut, le gestionnaire de paquets, Homebrew sur Mac, Scoop sur Windows, installe les six autres : git, le bouton annuler ; ripgrep, chercher vite ; jq, lire le JSON ; Node.js, pour les extensions ; FFmpeg, le son et la vidéo ; Whisper, transcrire chez vous.">
+<div class="slide-frame"><header class="slide-tete"><span class="slide-code">R1</span><h2 class="slide-titre">Encore plus de super-pouvoirs</h2></header><p class="slide-projection">Sept programmes gratuits que l’agent sait piloter. Aucun n’est nécessaire : installez-les le jour où ils servent.</p><div class="slide-visuel"><svg class="scene-svg" viewBox="0 0 1200 400" role="img" aria-label="Sept programmes gratuits. En haut, le gestionnaire de paquets, Homebrew sur Mac, Scoop sur Windows, installe les cinq suivants : git, le bouton annuler ; ripgrep, chercher vite ; jq, lire le JSON ; Node.js, pour les extensions ; FFmpeg, le son et la vidéo ; et, installé par uv, Whisper, transcrire chez vous.">
   <!-- Matière : étape 24 de l'explainer (rôles, colis du gestionnaire) ; dessins de montage.md, clé super_pouvoirs. -->
   <style>
     .r1-carte { fill: var(--surface); stroke: var(--ink); stroke-width: 2.5; }
@@ -3335,14 +3335,14 @@
     <text class="t-label" x="470" y="48" style="fill: var(--ink)">Gestionnaire de paquets</text>
     <text x="470" y="82" style="font: 400 18px var(--sans); fill: var(--muted)">Homebrew sur Mac, Scoop sur Windows</text>
   </g>
-  <text class="t-main anim-apparait" x="890" y="66" style="--d: .5s; fill: var(--orange)">installe les six autres</text>
+  <text class="t-main anim-apparait" x="890" y="66" style="--d: .5s; fill: var(--orange)">installe les cinq suivants</text>
 
-  <!-- Distribution vers les six -->
-  <path class="trait-fin anim-trace" pathLength="100" style="--d: .55s; --t: .5s" d="M600 110 V136 M90 136 H1110"/>
+  <!-- Distribution vers les cinq ; Whisper passe par uv -->
+  <path class="trait-fin anim-trace" pathLength="100" style="--d: .55s; --t: .5s" d="M600 110 V136 M90 136 H906"/>
   <g class="trait-fin anim-apparait" style="--d: .95s">
     <path d="M90 136 V164" marker-end="url(#r1-pointe)"/><path d="M294 136 V164" marker-end="url(#r1-pointe)"/>
     <path d="M498 136 V164" marker-end="url(#r1-pointe)"/><path d="M702 136 V164" marker-end="url(#r1-pointe)"/>
-    <path d="M906 136 V164" marker-end="url(#r1-pointe)"/><path d="M1110 136 V164" marker-end="url(#r1-pointe)"/>
+    <path d="M906 136 V164" marker-end="url(#r1-pointe)"/><text x="1110" y="156" style="font: 600 18px var(--sans); fill: var(--orange); stroke: none; text-anchor: middle">par uv</text>
   </g>
 
   <!-- 1. git : une frise de points de retour, et l'on remonte -->
@@ -3418,8 +3418,8 @@
   </g>
 </svg>
 </div></div>
-<aside class="a-faire" aria-label="À faire"><h3 class="a-faire-titre">À faire</h3><p class="consigne">Installez d’abord le gestionnaire de paquets : il installe les six autres. Si le terminal ne reconnaît pas les commandes suivantes, relancez-le.</p><div class="selecteur" role="group" aria-label="Votre système"><span class="selecteur-libelle">Votre système</span><button type="button" data-choix="systeme" data-valeur="mac" aria-pressed="false">Mac</button><button type="button" data-choix="systeme" data-valeur="windows" aria-pressed="false">Windows</button></div><div class="commande variante" data-systeme="mac"><p class="variante-titre">Sur Mac</p><p class="legende">Homebrew, le gestionnaire de paquets du Mac, qui installera les six autres et se chargera de leurs mises à jour.</p><pre><code class="a-copier">/bin/bash -c &quot;$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)&quot;</code></pre><button type="button" class="copier" data-copier>Copier</button></div>
-<div class="commande variante" data-systeme="windows"><p class="variante-titre">Sur Windows</p><p class="legende">Scoop, le gestionnaire de paquets de Windows, qui installera les six autres et se chargera de leurs mises à jour.</p><pre><code class="a-copier">Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+<aside class="a-faire" aria-label="À faire"><h3 class="a-faire-titre">À faire</h3><p class="consigne">Installez d’abord le gestionnaire de paquets : il installe les cinq suivants ; Whisper passe par uv. Si le terminal ne reconnaît pas les commandes suivantes, relancez-le.</p><div class="selecteur" role="group" aria-label="Votre système"><span class="selecteur-libelle">Votre système</span><button type="button" data-choix="systeme" data-valeur="mac" aria-pressed="false">Mac</button><button type="button" data-choix="systeme" data-valeur="windows" aria-pressed="false">Windows</button></div><div class="commande variante" data-systeme="mac"><p class="variante-titre">Sur Mac</p><p class="legende">Homebrew, le gestionnaire de paquets du Mac, qui installera les cinq suivants et se chargera de leurs mises à jour.</p><pre><code class="a-copier">/bin/bash -c &quot;$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)&quot;</code></pre><button type="button" class="copier" data-copier>Copier</button></div>
+<div class="commande variante" data-systeme="windows"><p class="variante-titre">Sur Windows</p><p class="legende">Scoop, le gestionnaire de paquets de Windows, qui installera les cinq suivants et se chargera de leurs mises à jour.</p><pre><code class="a-copier">Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
 irm get.scoop.sh | iex</code></pre><button type="button" class="copier" data-copier>Copier</button></div><div class="commande variante" data-systeme="mac"><p class="variante-titre">Sur Mac</p><p class="legende">git garde l’historique du dossier : un bouton « annuler » qui remonte aussi loin que vous voulez.</p><pre><code class="a-copier">brew install git</code></pre><button type="button" class="copier" data-copier>Copier</button></div>
 <div class="commande variante" data-systeme="windows"><p class="variante-titre">Sur Windows</p><p class="legende">git garde l’historique du dossier : un bouton « annuler » qui remonte aussi loin que vous voulez.</p><pre><code class="a-copier">scoop install git</code></pre><button type="button" class="copier" data-copier>Copier</button></div><div class="commande variante" data-systeme="mac"><p class="variante-titre">Sur Mac</p><p class="legende">ripgrep cherche un mot dans des centaines de fichiers en une fraction de seconde.</p><pre><code class="a-copier">brew install ripgrep</code></pre><button type="button" class="copier" data-copier>Copier</button></div>
 <div class="commande variante" data-systeme="windows"><p class="variante-titre">Sur Windows</p><p class="legende">ripgrep cherche un mot dans des centaines de fichiers en une fraction de seconde.</p><pre><code class="a-copier">scoop install ripgrep</code></pre><button type="button" class="copier" data-copier>Copier</button></div><div class="commande variante" data-systeme="mac"><p class="variante-titre">Sur Mac</p><p class="legende">jq tire la ligne utile d’un fichier JSON sans tout lire.</p><pre><code class="a-copier">brew install jq</code></pre><button type="button" class="copier" data-copier>Copier</button></div>
