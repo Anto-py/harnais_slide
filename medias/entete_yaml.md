@@ -42,4 +42,4 @@ description: "Ce que la skill produit. Se déclenche sur « une phrase que je di
 4. Dans le texte entre guillemets, employez les guillemets français (« »).
 5. Une date s'écrit `AAAA-MM-JJ`.
 
-Ailleurs, un fichier peut se passer d'en-tête. S'il en a un, les règles 1, 2 et 5 s'appliquent.
+En dehors des fichiers visés par ces deux modèles, un fichier peut se passer d'en-tête. S'il en a un, les règles 1, 2 et 5 s'appliquent.
