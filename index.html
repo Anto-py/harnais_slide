@@ -2319,18 +2319,141 @@
 </section>
 
 <section class="slide" id="s4" data-code="S4" data-partie="skills" data-chapter="skills" data-chapter-label="Skills" aria-label="S4, Pourquoi des règles d&#x27;écriture">
-<div class="slide-frame"><header class="slide-tete"><span class="slide-code">S4</span><h2 class="slide-titre">Pourquoi des règles d’écriture</h2></header><p class="slide-projection">Un nom clair et un en-tête régulier : l’agent trouve sans tout ouvrir, et un programme peut vérifier.</p><div class="slide-visuel"><div class="visuel-a-venir" role="img" aria-label="Visuel à venir"><span>Visuel à venir</span></div>
+<div class="slide-frame"><header class="slide-tete"><span class="slide-code">S4</span><h2 class="slide-titre">Pourquoi des règles d’écriture</h2></header><p class="slide-projection">Un nom clair et un en-tête régulier : l’agent trouve sans tout ouvrir, et un programme peut vérifier.</p><div class="slide-visuel"><svg class="scene-svg" viewBox="0 0 1200 400" role="img" aria-label="À gauche, trois fichiers du même sujet nommés chacun à sa façon : Éval finale (2).md, evaluation-finale.md et notes2.md. Lequel ouvrir ? À droite, un seul fichier au nom régulier, evaluation_finale.md, avec son en-tête : type, description, date. L’agent le trouve sans tout ouvrir, et un programme peut le vérifier.">
+  <!-- Les deux premiers noms sont ceux du panneau de S4. Orange : ce qui déroute ; teal : ce qui est régulier. -->
+  <style>
+    .s4-feuille { fill: var(--surface); stroke: var(--ink); stroke-width: 2; stroke-linejoin: round; }
+    .s4-entete { fill: var(--jaune-soft); stroke: var(--jaune); stroke-width: 2; }
+    .s4-ligne { fill: var(--line); }
+    .scene-svg .s4-nom { font: 700 19px var(--mono); }
+    .scene-svg .s4-cle { font: 400 16px var(--mono); }
+    .scene-svg .s4-doute { font: 700 34px var(--sans); fill: var(--orange); text-anchor: middle; }
+    .s4-teal { fill: none; stroke: var(--teal); stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+
+  <!-- Trois noms, un même sujet -->
+  <g class="anim-pose">
+    <path class="s4-feuille" d="M20 30 h296 l20 20 v54 h-316 z M316 30 v20 h20"/>
+    <text class="s4-nom" x="42" y="75">Éval finale (2).md</text>
+    <text class="s4-doute" x="372" y="80">?</text>
+  </g>
+  <g class="anim-pose" style="--d: .2s">
+    <path class="s4-feuille" d="M64 130 h296 l20 20 v54 h-316 z M360 130 v20 h20"/>
+    <text class="s4-nom" x="86" y="175">evaluation-finale.md</text>
+    <text class="s4-doute" x="416" y="180">?</text>
+  </g>
+  <g class="anim-pose" style="--d: .4s">
+    <path class="s4-feuille" d="M32 230 h296 l20 20 v54 h-316 z M328 230 v20 h20"/>
+    <text class="s4-nom" x="54" y="275">notes2.md</text>
+    <text class="s4-doute" x="384" y="280">?</text>
+  </g>
+  <text class="t-main anim-apparait" x="210" y="362" text-anchor="middle" style="--d: .7s; fill: var(--orange)">lequel ouvrir&#8239;?</text>
+
+  <path class="anim-apparait" style="--d: .8s; fill: none; stroke: var(--line); stroke-width: 2; stroke-dasharray: 4 8" d="M464 20 V380"/>
+
+  <!-- Un nom clair, un en-tête régulier -->
+  <g class="anim-apparait" style="--d: 1s">
+    <path class="s4-feuille" d="M512 30 h352 l26 26 v270 h-378 z M864 30 v26 h26"/>
+    <text class="s4-nom" x="536" y="72" style="fill: var(--teal)">evaluation_finale.md</text>
+  </g>
+  <g class="anim-apparait" style="--d: 1.25s">
+    <rect class="s4-entete" x="530" y="92" width="342" height="128" rx="6"/>
+    <text class="s4-cle" x="546" y="120">type: methode</text>
+    <text class="s4-cle" x="546" y="148">description: "Comment je</text>
+    <text class="s4-cle" x="546" y="172">prépare un examen."</text>
+    <text class="s4-cle" x="546" y="204">date_created: 2026-01-31</text>
+    <g class="s4-ligne"><rect x="536" y="244" width="300" height="9" rx="2"/><rect x="536" y="266" width="326" height="9" rx="2"/><rect x="536" y="288" width="240" height="9" rx="2"/></g>
+  </g>
+  <text class="t-main anim-apparait" x="701" y="362" text-anchor="middle" style="--d: 1.4s; fill: var(--teal)">celui-ci</text>
+
+  <path class="s4-teal anim-trace" pathLength="100" style="--d: 1.6s; --t: .4s" d="M904 110 H956 M944 98 L956 110 L944 122"/>
+  <g class="anim-apparait" style="--d: 1.8s">
+    <circle class="s4-teal" cx="996" cy="104" r="20" style="stroke-width: 5"/>
+    <path class="s4-teal" style="stroke-width: 7" d="M1011 119 L1026 134"/>
+    <text class="t-label" x="1046" y="104">L’agent</text>
+    <text class="t-petit" x="1046" y="132" style="fill: var(--muted)">trouve vite</text>
+  </g>
+  <path class="s4-teal anim-trace" pathLength="100" style="--d: 2s; --t: .4s" d="M904 236 H956 M944 224 L956 236 L944 248"/>
+  <g class="anim-apparait" style="--d: 2.2s">
+    <path class="s4-teal" style="stroke-width: 7" d="M976 234 l16 18 l32 -40"/>
+    <text class="t-label" x="1046" y="230">Le programme</text>
+    <text class="t-petit" x="1046" y="258" style="fill: var(--muted)">vérifie</text>
+  </g>
+</svg>
 </div><nav class="slide-liens" aria-label="Détours"><a href="#sc4" data-aller="SC4" class="lien-detour"><span class="code">SC4</span> L’en-tête d’une fiche</a><a href="#f3" data-aller="F3" class="lien-detour"><span class="code">F3</span> Pourquoi il n’ouvre pas tout</a></nav></div>
 <aside class="a-faire complement" aria-label="À faire"><p class="consigne">Vous devinez que « Éval finale (2).md » et « evaluation-finale.md » parlent de la même chose ; un programme y voit deux noms sans rapport. Ces règles sont une convention : d’autres marcheraient aussi, pourvu que tout le harnais suive les mêmes.</p><div class="corps"><ul><li><strong>Trouver.</strong> L’agent lit d’abord les noms et les en-têtes, puis n’ouvre que les fichiers utiles : sa fenêtre de contexte se remplit moins vite.</li><li><strong>Ne rien casser.</strong> Un espace peut couper une commande en deux, et un accent ne s’enregistre pas toujours de la même façon d’un ordinateur à l’autre.</li><li><strong>Vérifier.</strong> Un programme ne contrôle que ce qui est régulier. Il repère une date mal écrite si toutes doivent avoir la même forme.</li></ul></div></aside>
 </section>
 
 <section class="slide" id="s5" data-code="S5" data-partie="skills" data-chapter="skills" data-chapter-label="Skills" aria-label="S5, Les mains dans le cambouis">
-<div class="slide-frame"><header class="slide-tete"><span class="slide-code">S5</span><h2 class="slide-titre">Les mains dans le cambouis</h2></header><p class="slide-projection">Un programme qui contrôle. <span data-etape="1">Un hook qui le lance tout seul.</span> <span data-etape="2">Une skill pour l’appeler quand vous voulez.</span></p><div class="slide-visuel"><div class="visuel-a-venir" role="img" aria-label="Visuel à venir"><span>Visuel à venir</span></div>
+<div class="slide-frame"><header class="slide-tete"><span class="slide-code">S5</span><h2 class="slide-titre">Les mains dans le cambouis</h2></header><p class="slide-projection">Un programme qui contrôle. <span data-etape="1">Un hook qui le lance tout seul.</span> <span data-etape="2">Une skill pour l’appeler quand vous voulez.</span></p><div class="slide-visuel"><svg class="scene-svg" viewBox="0 0 1200 400" role="img" aria-label="Au centre, le programme validateur.py lit une fiche et rend son rapport : nom, type et date en écart, texte non jugé. Au premier clic, le hook : l’agent écrit un fichier, le programme se lance tout seul. Au deuxième clic, la skill : vous demandez si vos fiches sont en ordre, et la skill lance le même programme.">
+  <!-- Un seul programme, deux façons de le lancer. Étape 1 : le hook (teal, l'agent) ; étape 2 : la skill (orange, vous). -->
+  <style>
+    .s5-carte { fill: var(--surface); stroke: var(--ink); stroke-width: 2; stroke-linejoin: round; }
+    .s5-programme { fill: var(--teal-sombre); }
+    .scene-svg .s5-clair { fill: var(--paper); }
+    .scene-svg .s5-mono { font: 700 18px var(--mono); }
+    .scene-svg .s5-rapport { font: 400 17px var(--mono); }
+    .s5-teal, .s5-orange, .s5-encre { fill: none; stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; }
+    .s5-teal { stroke: var(--teal); }
+    .s5-orange { stroke: var(--orange); }
+    .s5-encre { stroke: var(--ink); }
+  </style>
+
+  <!-- Le programme et son rapport -->
+  <g class="anim-pose">
+    <rect class="s5-programme" x="520" y="112" width="250" height="150" rx="12"/>
+    <text class="t-label s5-clair" x="645" y="166" text-anchor="middle">Le programme</text>
+    <text class="s5-mono s5-clair" x="645" y="200" text-anchor="middle">validateur.py</text>
+    <text class="t-petit" x="645" y="234" text-anchor="middle" style="fill: var(--jaune)">signale, ne corrige pas</text>
+  </g>
+  <path class="s5-encre anim-trace" pathLength="100" style="--d: .4s; --t: .4s" d="M786 187 H844 M832 175 L844 187 L832 199"/>
+  <g class="anim-apparait" style="--d: .7s">
+    <path class="s5-carte" d="M862 72 h286 l24 24 v206 h-310 z M1148 72 v24 h24"/>
+    <text class="t-label" x="886" y="112">Rapport</text>
+    <g class="s5-orange"><path d="M888 140 l14 14 m0 -14 l-14 14"/><path d="M888 178 l14 14 m0 -14 l-14 14"/><path d="M888 216 l14 14 m0 -14 l-14 14"/></g>
+    <text class="s5-rapport" x="920" y="153">nom : un tiret</text>
+    <text class="s5-rapport" x="920" y="191">type : absent</text>
+    <text class="s5-rapport" x="920" y="229">date : 14/03/2026</text>
+    <text class="t-petit" x="888" y="274" style="fill: var(--muted)">même fichier, même verdict</text>
+  </g>
+
+  <!-- Le hook : l'agent écrit, le programme part -->
+  <g data-etape="1">
+    <g class="anim-apparait">
+      <path class="s5-carte" style="stroke: var(--teal)" d="M20 26 h214 l20 20 v92 h-234 z M234 26 v20 h20"/>
+      <text class="t-label" x="40" y="66" style="fill: var(--teal)">L’agent</text>
+      <text class="t-petit" x="40" y="96">crée ou modifie</text>
+      <text class="t-petit" x="40" y="120">un fichier</text>
+    </g>
+    <path class="s5-teal anim-trace" pathLength="100" style="--d: .3s; --t: .6s" d="M266 82 H420 C470 82 462 150 506 150 M494 138 L506 150 L494 162"/>
+    <g class="anim-pose" style="--d: .5s">
+      <circle cx="362" cy="82" r="34" style="fill: var(--teal); stroke: var(--paper); stroke-width: 6"/>
+      <path d="M368 60 L350 86 H362 L356 104 L375 77 H363 z" style="fill: var(--jaune)"/>
+    </g>
+    <text class="t-main anim-apparait" x="362" y="36" text-anchor="middle" style="--d: .7s; fill: var(--teal)">hook</text>
+  </g>
+
+  <!-- La skill : vous demandez -->
+  <g data-etape="2">
+    <g class="anim-apparait">
+      <path d="M34 240 h206 a14 14 0 0 1 14 14 v66 a14 14 0 0 1 -14 14 h-158 l-22 20 v-20 h-26 a14 14 0 0 1 -14 -14 v-66 a14 14 0 0 1 14 -14 z" style="fill: var(--jaune-soft); stroke: var(--orange); stroke-width: 2.5; stroke-linejoin: round"/>
+      <text class="t-petit" x="40" y="282">Mes fiches sont-</text>
+      <text class="t-petit" x="40" y="308">elles en ordre&#8239;?</text>
+      <text class="t-main" x="82" y="382" style="fill: var(--orange)">vous</text>
+    </g>
+    <path class="s5-orange anim-trace" pathLength="100" style="--d: .3s; --t: .6s" d="M266 288 H420 C470 288 462 224 506 224 M494 212 L506 224 L494 236"/>
+    <g class="anim-pose" style="--d: .5s">
+      <path class="s5-carte" style="stroke: var(--orange); stroke-width: 3" d="M304 256 h96 l18 18 v48 h-114 z M400 256 v18 h18"/>
+      <text x="361" y="300" text-anchor="middle" style="font: 700 16px var(--mono)">SKILL.md</text>
+    </g>
+    <text class="t-main anim-apparait" x="361" y="356" text-anchor="middle" style="--d: .7s; fill: var(--orange)">skill</text>
+  </g>
+</svg>
 </div><nav class="slide-liens" aria-label="Détours"><a href="#a6" data-aller="A6" class="lien-detour"><span class="code">A6</span> Des programmes sur la machine</a><a href="#s3" data-aller="S3" class="lien-detour"><span class="code">S3</span> Recevoir une skill</a><a href="#s4" data-aller="S4" class="lien-detour"><span class="code">S4</span> Pourquoi des règles d’écriture</a></nav></div>
-<aside class="a-faire" aria-label="À faire"><h3 class="a-faire-titre">À faire</h3><p class="consigne">Vous allez fabriquer de quoi entretenir votre harnais selon les règles reçues, en conversation avec votre agent : posez-lui des questions, donnez-lui les documents, demandez-lui des propositions, déclenchez une ou plusieurs skills. Il n’y a pas de demande toute faite à coller : l’exercice sert à explorer ces mécanismes par vous-même. Avancez une pièce à la fois et essayez chacune avant de passer à la suivante.</p><article class="carte carte-skill" data-skill="creer_skill"><h3 class="carte-titre"><code>creer_skill</code></h3><p class="carte-role">Crée une skill dans <code>4.automatisations/skills/</code> et l’inscrit dans <code>AGENTS.md</code>, ou vérifie une skill qui se déclenche mal</p><div class="carte-actions"><button type="button" class="telecharger" data-telecharger="creer_skill">Télécharger <code>creer_skill.zip</code></button></div></article><ol class="integration"><li>Décompressez l’archive et glissez son dossier dans <code>1.depot/</code>.</li><li>Faites-la examiner :<div class="phrase"><q class="a-copier">analyse cette skill avant de l&#x27;intégrer : à quoi sert-elle, est-elle sûre (ce qu&#x27;elle lit, ce qu&#x27;elle écrit, ce qu&#x27;elle lance, ce qu&#x27;elle envoie au dehors), et comment s&#x27;intégrerait-elle harmonieusement dans mon harnais ?</q><button type="button" class="copier" data-copier>Copier</button></div></li><li>Si sa réponse vous convient, faites-la intégrer :<div class="phrase"><q class="a-copier">intègre la skill que j&#x27;ai déposée dans 1.depot/</q><button type="button" class="copier" data-copier>Copier</button></div></li></ol><article class="carte carte-fichier"><h3 class="carte-titre"><code>regles_ecriture.md</code></h3><p class="carte-role">Comment nommer les dossiers et les fichiers</p><div class="carte-actions"><a class="telecharger" href="medias/regles_ecriture.md" download="regles_ecriture.md">Télécharger <code>regles_ecriture.md</code></a></div></article><article class="carte carte-fichier"><h3 class="carte-titre"><code>entete_yaml.md</code></h3><p class="carte-role">Le modèle d’en-tête d’une fiche et d’une skill, avec ses règles</p><div class="carte-actions"><a class="telecharger" href="medias/entete_yaml.md" download="entete_yaml.md">Télécharger <code>entete_yaml.md</code></a></div></article><article class="carte carte-fichier"><h3 class="carte-titre"><code>Evaluation-Formative.md</code></h3><p class="carte-role">La fiche à réparer, pour essayer vos trois pièces</p><div class="carte-actions"><a class="telecharger" href="medias/Evaluation-Formative.md" download="Evaluation-Formative.md">Télécharger <code>Evaluation-Formative.md</code></a></div></article><div class="corps"><p><strong>Les trois pièces</strong></p>
+<aside class="a-faire" aria-label="À faire"><h3 class="a-faire-titre">À faire</h3><p class="consigne">Vous allez fabriquer de quoi entretenir votre harnais selon les règles reçues, en conversation avec votre agent. Il n’y a pas de demande toute faite à coller : l’exercice sert à explorer ces mécanismes par vous-même. Avancez une pièce à la fois et essayez chacune avant de passer à la suivante.</p><article class="carte carte-skill" data-skill="creer_skill"><h3 class="carte-titre"><code>creer_skill</code></h3><p class="carte-role">Crée une skill dans <code>4.automatisations/skills/</code> et l’inscrit dans <code>AGENTS.md</code>, ou vérifie une skill qui se déclenche mal</p><div class="carte-actions"><button type="button" class="telecharger" data-telecharger="creer_skill">Télécharger <code>creer_skill.zip</code></button></div></article><ol class="integration"><li>Décompressez l’archive et glissez son dossier dans <code>1.depot/</code>.</li><li>Faites-la examiner :<div class="phrase"><q class="a-copier">analyse cette skill avant de l&#x27;intégrer : à quoi sert-elle, est-elle sûre (ce qu&#x27;elle lit, ce qu&#x27;elle écrit, ce qu&#x27;elle lance, ce qu&#x27;elle envoie au dehors), et comment s&#x27;intégrerait-elle harmonieusement dans mon harnais ?</q><button type="button" class="copier" data-copier>Copier</button></div></li><li>Si sa réponse vous convient, faites-la intégrer :<div class="phrase"><q class="a-copier">intègre la skill que j&#x27;ai déposée dans 1.depot/</q><button type="button" class="copier" data-copier>Copier</button></div></li></ol><article class="carte carte-fichier"><h3 class="carte-titre"><code>regles_ecriture.md</code></h3><p class="carte-role">Comment nommer les dossiers et les fichiers</p><div class="carte-actions"><a class="telecharger" href="medias/regles_ecriture.md" download="regles_ecriture.md">Télécharger <code>regles_ecriture.md</code></a></div></article><article class="carte carte-fichier"><h3 class="carte-titre"><code>entete_yaml.md</code></h3><p class="carte-role">Le modèle d’en-tête d’une fiche et d’une skill, avec ses règles</p><div class="carte-actions"><a class="telecharger" href="medias/entete_yaml.md" download="entete_yaml.md">Télécharger <code>entete_yaml.md</code></a></div></article><article class="carte carte-fichier"><h3 class="carte-titre"><code>Evaluation-Formative.md</code></h3><p class="carte-role">La fiche à réparer, pour essayer vos trois pièces</p><div class="carte-actions"><a class="telecharger" href="medias/Evaluation-Formative.md" download="Evaluation-Formative.md">Télécharger <code>Evaluation-Formative.md</code></a></div></article><div class="corps"><p><strong>Les trois pièces</strong></p>
 <ul><li><strong>Le programme</strong> est déterministe : les mêmes fichiers donnent toujours le même verdict. Il signale les écarts, il ne corrige rien.</li><li><strong>Le hook</strong> est une commande que votre agent lance de lui-même après un événement, ici chaque fois qu’il crée ou modifie un fichier. Chaque agent a sa façon de le déclarer : demandez au vôtre de consulter sa documentation. Il peut vous demander l’autorisation de modifier ses réglages : lisez ce qu’il ajoute, puis acceptez.</li><li><strong>La skill</strong> lance le même programme quand vous le demandez, sur tout le harnais ou sur un dossier.</li></ul>
-<p><strong>Si vous êtes bloqué, demandez à votre agent</strong></p>
-<ul><li>« Qu’est-ce qu’un hook, et à quoi me servirait-il ici ? »</li><li>« Propose-moi un plan avant d’écrire quoi que ce soit. »</li><li>« Explique-moi ce que tu viens de faire, sans jargon. »</li></ul>
+<p><strong>Pour réaliser ces trois pièces, vous allez discuter avec votre agent</strong></p>
+<ul><li>Posez-lui des questions.</li><li>Demandez-lui des explications, sans jargon.</li><li>Donnez-lui les documents téléchargés.</li><li>Demandez-lui de vous faire des propositions, avant qu’il écrive quoi que ce soit.</li><li>Demandez-lui d’essayer ce qu’il a construit.</li><li>Demandez-lui de corriger ce qui ne va pas.</li></ul>
 <p><strong>L’épreuve : une fiche à réparer</strong></p>
 <p><code>Evaluation-Formative.md</code> contient cinq erreurs de forme (le nom compte pour une, même s’il a plusieurs défauts). Ne les cherchez pas vous-même et ne les dites pas à l’agent : c’est à vos trois pièces de les trouver.</p>
 <ol><li><strong>La skill.</strong> Glissez la fiche dans <code>3.connaissances/notes/</code>. Rien ne se passe : le hook surveille ce que fait l’agent, pas ce que vous faites à la main. Dans une conversation neuve, demandez : « Mes fiches sont-elles en ordre ? » La skill doit se déclencher et annoncer les cinq erreurs, sans rien corriger.</li><li><strong>Le hook.</strong> Dans une nouvelle conversation, pour que le hook soit pris en compte, demandez : « Ajoute à la fiche sur l’évaluation formative un exemple tiré de mon métier. » L’agent modifie le fichier, et l’alerte doit arriver sans que vous ayez parlé de contrôle.</li><li><strong>Le programme.</strong> Demandez à l’agent de réparer la fiche en vous posant les questions nécessaires, puis de relancer le contrôle. C’est réussi quand il n’y a plus d’erreur.</li></ol>
@@ -2340,7 +2463,62 @@
 </section>
 
 <section class="slide" id="s6" data-code="S6" data-partie="skills" data-chapter="skills" data-chapter-label="Skills" aria-label="S6, Un bilan de santé du harnais">
-<div class="slide-frame"><header class="slide-tete"><span class="slide-code">S6</span><h2 class="slide-titre">Un bilan de santé du harnais</h2></header><p class="slide-projection">Le validateur contrôle les fichiers. <code>harnais_doctor</code> contrôle ce qui les relie : une skill oubliée, deux consignes qui se contredisent.</p><div class="slide-visuel"><div class="visuel-a-venir" role="img" aria-label="Visuel à venir"><span>Visuel à venir</span></div>
+<div class="slide-frame"><header class="slide-tete"><span class="slide-code">S6</span><h2 class="slide-titre">Un bilan de santé du harnais</h2></header><p class="slide-projection">Le validateur contrôle les fichiers. <code>harnais_doctor</code> contrôle ce qui les relie : une skill oubliée, deux consignes qui se contredisent.</p><div class="slide-visuel"><svg class="scene-svg" viewBox="0 0 1200 400" role="img" aria-label="Deux contrôles. À gauche, le programme constate : le dossier des skills contient fiche, journaling et validateur, mais AGENTS.md n’inscrit que les deux premières ; l’erreur est certaine. À droite, l’agent interprète : PERSONA.md demande de répondre court, AGENTS.md de détailler chaque étape ; c’est un doute, à vous de trancher.">
+  <!-- Consignes de droite inventées pour l'exemple. Le lien manquant est pointillé, donc en fondu, jamais .anim-trace. -->
+  <style>
+    .s6-carte { fill: var(--surface); stroke: var(--ink); stroke-width: 2; stroke-linejoin: round; }
+    .s6-icone { fill: var(--jaune-soft); stroke: var(--orange); stroke-width: 2; stroke-linejoin: round; }
+    .scene-svg .s6-fichier { font: 700 18px var(--mono); }
+    .scene-svg .s6-nom { font: 600 17px var(--mono); }
+    .s6-lien { fill: none; stroke: var(--teal); stroke-width: 3; stroke-linecap: round; }
+    .s6-manque { fill: none; stroke: var(--orange); stroke-width: 3; stroke-linecap: round; stroke-dasharray: 2 9; }
+    .s6-vide { fill: none; stroke: var(--orange); stroke-width: 2.5; stroke-dasharray: 6 7; }
+  </style>
+
+  <!-- Le programme constate -->
+  <text class="t-label anim-apparait" x="290" y="28" text-anchor="middle" style="fill: var(--teal)">Le programme constate</text>
+  <g class="anim-apparait" style="--d: .15s">
+    <path class="dossier-fond" d="M10 64 h78 l16 18 h136 v210 h-230 z"/>
+    <text class="s6-fichier" x="30" y="114">skills/</text>
+    <path class="s6-icone" d="M30 138 h12 l4 5 h16 v16 h-32 z"/><text class="s6-nom" x="74" y="156">fiche</text>
+    <path class="s6-icone" d="M30 186 h12 l4 5 h16 v16 h-32 z"/><text class="s6-nom" x="74" y="204">journaling</text>
+    <path class="s6-icone" d="M30 234 h12 l4 5 h16 v16 h-32 z"/><text class="s6-nom" x="74" y="252">validateur</text>
+  </g>
+  <g class="anim-apparait" style="--d: .35s">
+    <path class="s6-carte" d="M350 64 h196 l22 22 v206 h-218 z M546 64 v22 h22"/>
+    <text class="s6-fichier" x="372" y="114">AGENTS.md</text>
+    <text class="s6-nom" x="386" y="156">fiche</text>
+    <text class="s6-nom" x="386" y="204">journaling</text>
+  </g>
+  <path class="s6-lien anim-trace" pathLength="100" style="--d: .6s; --t: .4s" d="M252 150 H368"/>
+  <path class="s6-lien anim-trace" pathLength="100" style="--d: .8s; --t: .4s" d="M252 198 H368"/>
+  <g class="anim-apparait" style="--d: 1.1s">
+    <path class="s6-manque" d="M252 246 H368"/>
+    <rect class="s6-vide" x="380" y="228" width="164" height="36" rx="6"/>
+  </g>
+  <text class="t-main anim-apparait" x="290" y="352" text-anchor="middle" style="--d: 1.3s; fill: var(--orange)">oubliée&#8239;: c’est certain</text>
+
+  <path class="anim-apparait" style="--d: 1.4s; fill: none; stroke: var(--line); stroke-width: 2; stroke-dasharray: 4 8" d="M614 20 V380"/>
+
+  <!-- L'agent interprète -->
+  <text class="t-label anim-apparait" x="912" y="28" text-anchor="middle" style="--d: 1.5s; fill: var(--teal)">L’agent interprète</text>
+  <g class="anim-apparait" style="--d: 1.65s">
+    <path class="s6-carte" d="M654 90 h186 l22 22 v132 h-208 z M840 90 v22 h22"/>
+    <text class="s6-fichier" x="674" y="136">PERSONA.md</text>
+    <text class="t-petit" x="674" y="182">« Réponds court. »</text>
+  </g>
+  <g class="anim-apparait" style="--d: 1.8s">
+    <path class="s6-carte" d="M962 90 h186 l22 22 v132 h-208 z M1148 90 v22 h22"/>
+    <text class="s6-fichier" x="982" y="136">AGENTS.md</text>
+    <text class="t-petit" x="982" y="182">« Détaille chaque</text>
+    <text class="t-petit" x="982" y="208">étape. »</text>
+  </g>
+  <g class="anim-pose" style="--d: 2.1s">
+    <circle cx="912" cy="168" r="34" style="fill: var(--orange); stroke: var(--paper); stroke-width: 6"/>
+    <text x="912" y="181" text-anchor="middle" style="font: 700 36px var(--sans); fill: var(--paper)">?</text>
+  </g>
+  <text class="t-main anim-apparait" x="912" y="352" text-anchor="middle" style="--d: 2.3s; fill: var(--orange)">un doute&#8239;: à vous de trancher</text>
+</svg>
 </div><nav class="slide-liens" aria-label="Détours"><a href="#s5" data-aller="S5" class="lien-detour"><span class="code">S5</span> Construire le validateur</a><a href="#i1" data-aller="I1" class="lien-detour"><span class="code">I1</span> Une correction sert deux fois</a></nav></div>
 <aside class="a-faire" aria-label="À faire"><h3 class="a-faire-titre">À faire</h3><p class="consigne">Facultatif, en salle ou chez vous, une fois le validateur construit. Collez la première demande et relisez le brouillon. Pour l’essayer, retirez d’<code>AGENTS.md</code> la ligne d’une skill, enregistrez et collez la deuxième dans une conversation neuve, puis remettez la ligne.</p><div class="phrase"><q class="a-copier">Utilise la skill creer_skill pour créer la skill harnais_doctor, qui fait le bilan de santé de mon harnais sans rien modifier. D&#x27;abord un petit programme en Python, lancé par uv : mes six dossiers existent, chaque skill de 4.automatisations/skills/ est inscrite dans AGENTS.md et inversement, le name de chaque SKILL.md est celui de son dossier, IDENTITE.md et PERSONA.md n&#x27;ont plus de champ entre &lt; &gt;, le hook du validateur est en place. Lance aussi le programme du validateur. Ensuite, ta lecture : signale les consignes d&#x27;IDENTITE.md, PERSONA.md et AGENTS.md qui se contredisent. Rends un seul bilan, les erreurs certaines d&#x27;abord, tes doutes à part.</q><button type="button" class="copier" data-copier>Copier</button></div><div class="phrase"><q class="a-copier">Fais le bilan de santé de mon harnais.</q><button type="button" class="copier" data-copier>Copier</button></div><div class="phrase"><q class="a-copier">journalise ce qu&#x27;on vient de faire</q><button type="button" class="copier" data-copier>Copier</button></div><div class="corps"><p>Le programme constate : une skill est inscrite, ou elle ne l’est pas. L’agent interprète : deux consignes semblent se contredire, à vous de dire si c’est le cas. C’est pourquoi le bilan sépare les erreurs certaines des doutes, et ne corrige rien sans vous.</p></div></aside>
 </section>
