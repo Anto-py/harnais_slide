@@ -2463,65 +2463,63 @@
 </section>
 
 <section class="slide" id="s6" data-code="S6" data-partie="skills" data-chapter="skills" data-chapter-label="Skills" aria-label="S6, Un bilan de santé du harnais">
-<div class="slide-frame"><header class="slide-tete"><span class="slide-code">S6</span><h2 class="slide-titre">Un bilan de santé du harnais</h2></header><p class="slide-projection">Le validateur contrôle les fichiers. La skill <code>harnais_doctor</code> contrôle ce qui les relie : une skill oubliée dans <code>AGENTS.md</code>, deux consignes qui se contredisent.</p><div class="slide-visuel"><svg class="scene-svg" viewBox="0 0 1200 400" role="img" aria-label="Deux contrôles. À gauche, le programme constate : le dossier des skills contient fiche, journaling et validateur, mais AGENTS.md n’inscrit que les deux premières ; l’erreur est certaine. À droite, l’agent interprète : PERSONA.md demande de répondre court, AGENTS.md de détailler chaque étape ; c’est un doute, à vous de trancher.">
-  <!-- Consignes de droite inventées pour l'exemple. Le lien manquant est pointillé, donc en fondu, jamais .anim-trace. -->
+<div class="slide-frame"><header class="slide-tete"><span class="slide-code">S6</span><h2 class="slide-titre">Un bilan de santé du harnais</h2></header><p class="slide-projection">La skill <code>harnais_doctor</code> lance deux programmes : votre validateur, qui contrôle chaque fichier, et un nouveau, qui contrôle ce qui les relie.</p><div class="slide-visuel"><svg class="scene-svg" viewBox="0 0 1200 400" role="img" aria-label="La skill harnais_doctor lance deux programmes. Le premier est validateur.py, déjà construit : il contrôle chaque fichier. Le second est nouveau : il contrôle ce qui relie les fichiers. Leurs résultats se rejoignent dans un seul bilan : un nom à corriger, une skill oubliée dans AGENTS.md.">
+  <!-- Le validateur reprend la boîte sombre de S5 (même programme) ; le nouveau programme est en orange. Bilan inventé pour l'exemple. -->
   <style>
     .s6-carte { fill: var(--surface); stroke: var(--ink); stroke-width: 2; stroke-linejoin: round; }
-    .s6-icone { fill: var(--jaune-soft); stroke: var(--orange); stroke-width: 2; stroke-linejoin: round; }
-    .scene-svg .s6-fichier { font: 700 18px var(--mono); }
-    .scene-svg .s6-nom { font: 600 17px var(--mono); }
-    .s6-lien { fill: none; stroke: var(--teal); stroke-width: 3; stroke-linecap: round; }
-    .s6-manque { fill: none; stroke: var(--orange); stroke-width: 3; stroke-linecap: round; stroke-dasharray: 2 9; }
-    .s6-vide { fill: none; stroke: var(--orange); stroke-width: 2.5; stroke-dasharray: 6 7; }
+    .s6-ancien { fill: var(--teal-sombre); }
+    .s6-neuf { fill: var(--jaune-soft); stroke: var(--orange); stroke-width: 3; }
+    .scene-svg .s6-clair { fill: var(--paper); }
+    .scene-svg .s6-mono { font: 700 18px var(--mono); }
+    .scene-svg .s6-ligne { font: 400 17px var(--mono); }
+    .s6-teal, .s6-orange { fill: none; stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; }
+    .s6-teal { stroke: var(--teal); }
+    .s6-orange { stroke: var(--orange); }
   </style>
 
-  <!-- Le programme constate -->
-  <text class="t-label anim-apparait" x="290" y="28" text-anchor="middle" style="fill: var(--teal)">Le programme constate</text>
-  <g class="anim-apparait" style="--d: .15s">
-    <path class="dossier-fond" d="M10 64 h78 l16 18 h136 v210 h-230 z"/>
-    <text class="s6-fichier" x="30" y="114">skills/</text>
-    <path class="s6-icone" d="M30 138 h12 l4 5 h16 v16 h-32 z"/><text class="s6-nom" x="74" y="156">fiche</text>
-    <path class="s6-icone" d="M30 186 h12 l4 5 h16 v16 h-32 z"/><text class="s6-nom" x="74" y="204">journaling</text>
-    <path class="s6-icone" d="M30 234 h12 l4 5 h16 v16 h-32 z"/><text class="s6-nom" x="74" y="252">validateur</text>
+  <!-- La skill -->
+  <g class="anim-pose">
+    <path class="s6-carte" style="stroke-width: 3" d="M20 124 h204 l24 24 v128 h-228 z M224 124 v24 h24"/>
+    <text class="t-label" x="42" y="170">La skill</text>
+    <text class="s6-mono" x="42" y="206">harnais_doctor</text>
+    <text class="t-petit" x="42" y="246" style="fill: var(--muted)">lance les deux</text>
   </g>
-  <g class="anim-apparait" style="--d: .35s">
-    <path class="s6-carte" d="M350 64 h196 l22 22 v206 h-218 z M546 64 v22 h22"/>
-    <text class="s6-fichier" x="372" y="114">AGENTS.md</text>
-    <text class="s6-nom" x="386" y="156">fiche</text>
-    <text class="s6-nom" x="386" y="204">journaling</text>
-  </g>
-  <path class="s6-lien anim-trace" pathLength="100" style="--d: .6s; --t: .4s" d="M252 150 H368"/>
-  <path class="s6-lien anim-trace" pathLength="100" style="--d: .8s; --t: .4s" d="M252 198 H368"/>
-  <g class="anim-apparait" style="--d: 1.1s">
-    <path class="s6-manque" d="M252 246 H368"/>
-    <rect class="s6-vide" x="380" y="228" width="164" height="36" rx="6"/>
-  </g>
-  <text class="t-main anim-apparait" x="290" y="352" text-anchor="middle" style="--d: 1.3s; fill: var(--orange)">oubliée&#8239;: c’est certain</text>
 
-  <path class="anim-apparait" style="--d: 1.4s; fill: none; stroke: var(--line); stroke-width: 2; stroke-dasharray: 4 8" d="M614 20 V380"/>
+  <!-- Le validateur de S5 -->
+  <path class="s6-teal anim-trace" pathLength="100" style="--d: .4s; --t: .5s" d="M264 180 C330 180 330 95 408 95 M396 83 L408 95 L396 107"/>
+  <g class="anim-pose" style="--d: .7s">
+    <rect class="s6-ancien" x="424" y="26" width="310" height="138" rx="12"/>
+    <text class="t-label s6-clair" x="579" y="70" text-anchor="middle">Votre validateur</text>
+    <text class="s6-mono s6-clair" x="579" y="102" text-anchor="middle">validateur.py</text>
+    <text class="t-petit" x="579" y="138" text-anchor="middle" style="fill: var(--jaune)">contrôle chaque fichier</text>
+  </g>
 
-  <!-- L'agent interprète -->
-  <text class="t-label anim-apparait" x="912" y="28" text-anchor="middle" style="--d: 1.5s; fill: var(--teal)">L’agent interprète</text>
-  <g class="anim-apparait" style="--d: 1.65s">
-    <path class="s6-carte" d="M654 90 h186 l22 22 v132 h-208 z M840 90 v22 h22"/>
-    <text class="s6-fichier" x="674" y="136">PERSONA.md</text>
-    <text class="t-petit" x="674" y="182">« Réponds court. »</text>
+  <!-- Le nouveau programme -->
+  <path class="s6-orange anim-trace" pathLength="100" style="--d: 1s; --t: .5s" d="M264 220 C330 220 330 305 408 305 M396 293 L408 305 L396 317"/>
+  <g class="anim-pose" style="--d: 1.3s">
+    <rect class="s6-neuf" x="424" y="236" width="310" height="138" rx="12"/>
+    <text class="t-label" x="579" y="294" text-anchor="middle">Un nouveau programme</text>
+    <text class="t-petit" x="579" y="332" text-anchor="middle">contrôle ce qui les relie</text>
   </g>
-  <g class="anim-apparait" style="--d: 1.8s">
-    <path class="s6-carte" d="M962 90 h186 l22 22 v132 h-208 z M1148 90 v22 h22"/>
-    <text class="s6-fichier" x="982" y="136">AGENTS.md</text>
-    <text class="t-petit" x="982" y="182">« Détaille chaque</text>
-    <text class="t-petit" x="982" y="208">étape. »</text>
+
+  <!-- Un seul bilan -->
+  <path class="s6-teal anim-trace" pathLength="100" style="--d: 1.6s; --t: .4s" d="M750 95 C800 95 800 160 848 160 M836 148 L848 160 L836 172"/>
+  <path class="s6-orange anim-trace" pathLength="100" style="--d: 1.6s; --t: .4s" d="M750 305 C800 305 800 240 848 240 M836 228 L848 240 L836 252"/>
+  <g class="anim-apparait" style="--d: 2s">
+    <path class="s6-carte" d="M866 72 h286 l24 24 v232 h-310 z M1152 72 v24 h24"/>
+    <text class="t-label" x="890" y="114">Un seul bilan</text>
+    <path class="s6-teal" d="M892 147 l14 14 m0 -14 l-14 14"/>
+    <text class="s6-ligne" x="924" y="160">nom à corriger&#8239;:</text>
+    <text class="s6-ligne" x="924" y="186">Mes Notes.md</text>
+    <path class="s6-orange" d="M892 227 l14 14 m0 -14 l-14 14"/>
+    <text class="s6-ligne" x="924" y="240">skill oubliée dans</text>
+    <text class="s6-ligne" x="924" y="266">AGENTS.md&#8239;: fiche</text>
+    <text class="t-petit" x="890" y="306" style="fill: var(--muted)">signale, ne corrige pas</text>
   </g>
-  <g class="anim-pose" style="--d: 2.1s">
-    <circle cx="912" cy="168" r="34" style="fill: var(--orange); stroke: var(--paper); stroke-width: 6"/>
-    <text x="912" y="181" text-anchor="middle" style="font: 700 36px var(--sans); fill: var(--paper)">?</text>
-  </g>
-  <text class="t-main anim-apparait" x="912" y="352" text-anchor="middle" style="--d: 2.3s; fill: var(--orange)">un doute&#8239;: à vous de trancher</text>
 </svg>
 </div><nav class="slide-liens" aria-label="Détours"><a href="#s5" data-aller="S5" class="lien-detour"><span class="code">S5</span> Les mains dans le cambouis</a><a href="#i1" data-aller="I1" class="lien-detour"><span class="code">I1</span> Une correction sert deux fois</a></nav></div>
 <aside class="a-faire" aria-label="À faire"><h3 class="a-faire-titre">À faire</h3><p class="consigne">Cet exercice est facultatif : faites-le en salle ou chez vous, une fois le validateur construit. Vous allez créer la skill <code>harnais_doctor</code> en conversation avec votre agent, à l’aide de <code>creer_skill</code>, déjà intégrée en S5. Voici les objectifs ; le chemin est à vous.</p><div class="corps"><p><strong>Ce que votre skill doit réussir</strong></p>
-<ul><li><strong>Constater.</strong> Un programme vérifie que le harnais correspond à ce qu’il annonce. Par exemple, chaque skill rangée dans <code>4.automatisations/skills/</code> est inscrite dans <code>AGENTS.md</code>, et inversement. À vous de trouver ce qui mérite aussi d’être contrôlé.</li><li><strong>Interpréter.</strong> L’agent lit <code>IDENTITE.md</code>, <code>PERSONA.md</code> et <code>AGENTS.md</code>, et signale les consignes qui semblent se contredire.</li><li><strong>Rendre un seul bilan.</strong> Les erreurs certaines d’abord, les doutes à part : une skill est inscrite ou ne l’est pas, mais c’est à vous de dire si deux consignes se contredisent vraiment.</li><li><strong>Ne rien modifier.</strong> La skill signale, vous décidez.</li></ul>
+<ul><li><strong>Contrôler ce qui relie les fichiers.</strong> Un nouveau programme vérifie que le harnais correspond à ce qu’il annonce. Par exemple, chaque skill rangée dans <code>4.automatisations/skills/</code> est inscrite dans <code>AGENTS.md</code>, et inversement. À vous de trouver ce qui mérite aussi d’être contrôlé.</li><li><strong>Réutiliser votre validateur.</strong> La skill lance aussi le programme construit en S5, sans en recopier les règles : une règle qui change ne se corrige alors qu’à un seul endroit.</li><li><strong>Rendre un seul bilan.</strong> L’agent réunit les résultats des deux programmes et vous explique chaque erreur, sans jargon.</li><li><strong>Ne rien modifier.</strong> La skill signale, vous décidez.</li></ul>
 <p>Une fois la skill créée, ouvrez une conversation neuve et demandez un bilan de santé de votre harnais. Lisez-le, puis décidez de ce que vous corrigez.</p>
 <p>Terminez par le journal : notez ce que vous avez choisi de contrôler, et pourquoi.</p></div></aside>
 </section>
